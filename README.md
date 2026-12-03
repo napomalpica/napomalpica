@@ -1,4 +1,4 @@
-# Napoleón Malpica
+# Napo Malpica
 
 *Read in [English](#english) · Leer en [Español](#español)*
 
@@ -38,7 +38,7 @@ Geospatial workflow computing a 0–100 terrain difficulty index at 90 m resolut
 ### Contact
 
 - **Web / Digital Card (FR / EN):** [napomalpica.github.io](https://napomalpica.github.io)
-- **LinkedIn:** [linkedin.com/in/napoleón-malpica](https://www.linkedin.com/in/napole%C3%B3n-malpica-3355a512b/)
+- **LinkedIn:** [Napo Malpica](https://www.linkedin.com/in/napole%C3%B3n-malpica-3355a512b/)
 - **Email:** [napomalpica@gmail.com](mailto:napomalpica@gmail.com)
 
 ---
@@ -77,5 +77,5 @@ Flujo geoespacial para calcular un índice de dificultad del terreno (0–100) a
 ### Contacto
 
 - **Web / Tarjeta Digital (FR / EN):** [napomalpica.github.io](https://napomalpica.github.io)
-- **LinkedIn:** [linkedin.com/in/napoleón-malpica](https://www.linkedin.com/in/napole%C3%B3n-malpica-3355a512b/)
+- **LinkedIn:** [Napo Malpica](https://www.linkedin.com/in/napole%C3%B3n-malpica-3355a512b/)
 - **Correo electrónico:** [napomalpica@gmail.com](mailto:napomalpica@gmail.com)
