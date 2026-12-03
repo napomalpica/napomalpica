@@ -9,7 +9,7 @@
 ## English
 
 **Geomatics, GIS & Environmental Data Analysis**  
-Biologist · M.Sc. in Environmental Management (*Université Savoie Mont Blanc*) · Paris (Île-de-France), France
+Biologist · M.Sc. in Environmental Management (*Université Savoie Mont Blanc*) 
 
 I work on spatial analysis, satellite remote sensing, and data-driven workflows applied to environmental management, urban climate assessment, and socio-environmental projects.
 
