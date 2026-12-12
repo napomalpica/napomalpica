@@ -26,9 +26,9 @@ Biólogo con máster en Gestión Ambiental (*Université Savoie Mont Blanc*), ba
 ### 1. [Flora Vascular de Venezuela](https://github.com/napomalpica/flora-venezuela-explorer) · [Abrir explorador](https://flora-venezuela-explorer.pages.dev)
 *Proyecto principal · en desarrollo activo · ES / EN*
 
-Explorador botánico y geoespacial para consultar qué plantas vasculares existen en Venezuela, dónde se han registrado y con qué evidencia. Reúne más de **19 400 especies aceptadas**, **4 600 sinónimos** y **167 900 registros GPS** validados, reconciliando nombres con WCVP/POWO (Kew) e integrando el *Nuevo Catálogo* nacional, GBIF, PteridoPortal, libros rojos y 85 obras florísticas regionales.
+Catálogo digital y mapa interactivo de las plantas vasculares de Venezuela. El proyecto cruza bases de datos internacionales (WCVP/POWO de Kew, GBIF, PteridoPortal, UICN) con el *Nuevo Catálogo* nacional, libros rojos y más de 80 publicaciones botánicas revisadas y transcritas para saber qué especies hay en el país y dónde se han registrado.
 
-Cada fuente de evidencia se conserva y muestra por separado para que cualquier dato pueda auditarse. Incluye análisis geoespacial por áreas (estados, cuencas, áreas protegidas o polígonos cargados por el usuario), fichas por especie y verificaciones automáticas en GitHub Actions.
+Hoy reúne más de **19 400 especies aceptadas** y **167 900 registros GPS** depurados. Cada dato conserva su fuente por separado para poder verificarlo, e incluye fichas por especie, análisis por áreas (estados, cuencas, áreas protegidas o polígonos propios) y controles automáticos en GitHub Actions.
 
 `Python (pandas, GeoPandas, Shapely, rasterio)` · `QGIS` · `MapLibre GL` · `Turf.js` · `GitHub Actions`
 
@@ -83,7 +83,7 @@ Modelo multicriterio a 90 m en Google Earth Engine (pendiente, humedad del suelo
 
 Biologist with an M.Sc. in Environmental Management (*Université Savoie Mont Blanc*), based in Paris. I work with GIS, remote sensing, and environmental data across biodiversity, land-use planning, and urban climate.
 
-- **[Flora Vascular de Venezuela](https://github.com/napomalpica/flora-venezuela-explorer)** ([live explorer](https://flora-venezuela-explorer.pages.dev)) — Main project *(active development)*. Botanical and geospatial web explorer covering 19,400+ accepted vascular plant species and 167,900+ validated GPS records, reconciling names against WCVP/POWO (Kew) with per-source evidence tracking, custom area analysis (MapLibre GL), and automated CI checks.
+- **[Flora Vascular de Venezuela](https://github.com/napomalpica/flora-venezuela-explorer)** ([live explorer](https://flora-venezuela-explorer.pages.dev)) — Main project *(active development)*. Digital catalogue and interactive map of Venezuela's vascular plants, built by cross-checking global databases (Kew's WCVP/POWO, GBIF, PteridoPortal, IUCN) with the national catalogue, Red Books, and 80+ regional botanical publications. Covers 19,400+ accepted species and 167,900+ verified GPS records, keeping every source separate and traceable.
 - **[Observatoire ZAN — Île-de-France](https://github.com/napomalpica/zan-land-consumption-france)** ([live app](https://napomalpica.github.io/zan-land-consumption-france/)) — Public web map and PostGIS / GeoPandas pipeline covering 1,266 communes under France's *Zéro Artificialisation Nette* framework *(in French)*.
 - **[Îlots de chaleur urbains — Paris (2016–2026)](https://github.com/napomalpica/urban-heat-island-analytics)** — Multi-sensor satellite pipeline (Landsat 8/9, Sentinel-2, ERA5-Land, WorldPop), Streamlit observatory, and Power BI prototype for Paris's 20 *arrondissements* *(in French)*.
 - **[Kayapó Territory](https://github.com/napomalpica/Kayapo_Territory)** — 90 m terrain difficulty model in Google Earth Engine and QGIS support layers for north-eastern Pará, Brazil.
